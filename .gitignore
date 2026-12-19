@@ -1,0 +1,23 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.env
+.env.*
+.streamlit/secrets.toml
+database/*.db
+database/*.db-*
+app_backup.py
+*.bak
+*.log
+*.tmp
+.vscode/
+*.pdf
+# Dataset files
+dataset/*.csv
+models/processed_data.npz
+models/*_predictions.csv
+# Generated visualizations
+assets/*.html
